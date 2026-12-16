@@ -1,6 +1,7 @@
-# RS Caco2 Permeability
-## Standalone Caco-2 permeability model and dashboard
+# Uncertainity-Aware Prediction of Caco-2 Apparent Permeability
+## RS Caco2 Permeability
 
+#### Standalone Caco-2 permeability model and dashboard
 Predict small-molecule Caco-2 apparent permeability with the bundled 'RS Caco2 Permeability' model. The package provides a local dashboard and a command-line predictor. Both run offline once the Python environment is installed.
 
 Bundled checkpoint · `v20261204T163918-13305db1`
