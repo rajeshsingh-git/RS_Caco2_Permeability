@@ -55,6 +55,6 @@ CSV retains the input fields and records invalid structures with a reason. SDF e
 
 ## Bundled model
 
-The checkpoint is RS Caco-2 ensemble v1 (v20261204T163918-13305db1). The files in model/ contain its serialized estimators and the reference fingerprints and descriptors used for inference. Keep the manifest and every part together. The loader checks the SHA-256 checksum before loading the artifact. Each part is 24 MiB or smaller for browser upload to GitHub. [GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)
+The checkpoint is RS Caco-2 ensemble v1 (v20261204T163918-13305db1). The files in model/ contain its serialized estimators and the reference fingerprints and descriptors used for inference. Keep the manifest and every part together. The loader checks the SHA-256 checksum before loading the artifact. Each part is 24 MiB or smaller for browser upload to GitHub.
 
 The training lineage includes Caco-2 data attributed to Wang et al. and an OpenADMET ChEMBL 35 derivative. [Wang dataset reference](https://tdcommons.ai/single_pred_tasks/adme/#caco-2-cell-effective-permeability-wang-et-al) · [ChEMBL 35](https://doi.org/10.6019/CHEMBL.database.35) · [OpenADMET ChEMBL catalog](https://github.com/OpenADMET/data-catalogs/blob/main/catalogs/activities/CHEMBL_CACO2/CATALOG_ChEMBL35_Caco2_permeability.yaml)
