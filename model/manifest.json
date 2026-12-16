@@ -1,0 +1,19 @@
+{
+  "version": "v20261204T163918-13305db1",
+  "sha256": "ca7ec1714fc4fc0a53abd11d392b16b48b8071b65fee7e3a0e55a04f66cc7e3b",
+  "parts": [
+    "bundle.01.part",
+    "bundle.02.part",
+    "bundle.03.part",
+    "bundle.04.part"
+  ],
+  "software": {
+    "python": "3.11.14",
+    "rdkit": "2024.03.6",
+    "scikit_learn": "1.8.0",
+    "numpy": "1.26.4",
+    "joblib": "1.5.3",
+    "features": 1
+  },
+  "endpoint": "log10 Papp (cm/s)"
+}

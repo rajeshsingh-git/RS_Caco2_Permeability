@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="rs-token" content="__TOKEN__">
+  <title>RS Caco2 Permeability</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>RS Caco2 Permeability</h1>
+      <p>Model v1 · v20261204T163918-13305db1</p>
+    </header>
+    <form id="predict-form">
+      <label>Input file
+        <input name="input" type="file" accept=".csv,.sdf,.sd,.mol,.smi,.smil,.smiles,.txt" required>
+      </label>
+      <label>CSV SMILES column <small>Optional</small>
+        <input name="smiles" type="text" placeholder="Auto-detect">
+      </label>
+      <button>Run prediction</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <section id="results" aria-labelledby="results-title" hidden>
+      <div class="results-header">
+        <h2 id="results-title">Predictions</h2>
+        <div class="downloads">
+          <a id="download-csv" download="RS_caco2.csv">Download CSV</a>
+          <a id="download-sdf" download="RS_caco2.sdf">Download SDF</a>
+        </div>
+      </div>
+      <p id="summary"></p>
+      <div class="table-wrap" tabindex="0" aria-label="Prediction preview">
+        <table>
+          <thead><tr>
+            <th scope="col">Row</th><th scope="col">Compound</th>
+            <th scope="col">log₁₀ Papp (cm/s)</th><th scope="col">90% interval</th>
+            <th scope="col">Max Tanimoto</th><th scope="col">Status</th>
+          </tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+*_RS_caco2*.csv
+*_RS_caco2*.sdf
