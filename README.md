@@ -1,5 +1,6 @@
 # Uncertainity-Aware Prediction of Caco-2 Apparent Permeability
 ## RS Caco2 Permeability
+<img width="3940" height="1153" alt="Graphical_Abstract" src="https://github.com/user-attachments/assets/5b7ff921-8dd8-4a92-b1c1-cbf9516ab980" />
 
 Predict small-molecule Caco-2 apparent permeability with the bundled 'RS Caco2 Permeability' model. The package provides a local dashboard and a command-line predictor. Both run offline once the Python environment is installed.
 
